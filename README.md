@@ -350,27 +350,9 @@ Chúng tôi hoan nghênh mọi đóng góp! Vui lòng làm theo các bước sau
 
 ---
 
-## 🐛 Báo Lỗi
-
-Nếu bạn tìm thấy lỗi, vui lòng tạo issue tại [GitHub Issues](https://github.com/your-username/storyverse/issues) với thông tin:
-- Mô tả lỗi chi tiết
-- Các bước tái hiện lỗi
-- Screenshots/videos (nếu có)
-- Device và OS version
-
----
-
 ## 📄 License
 
 Dự án này được phân phối dưới giấy phép MIT. Xem file [LICENSE](LICENSE) để biết thêm chi tiết.
-
----
-
-## 👨‍💻 Tác Giả
-
-**StoryVerse Team**
-- GitHub: [@your-username](https://github.com/your-username)
-- Email: contact@storyverse.app
 
 ---
 
