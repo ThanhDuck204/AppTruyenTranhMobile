@@ -1,0 +1,28 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub/
+build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Generated files
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+
+# Dart
+.dart_tool/package_config.json
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+hs_err_pid*
